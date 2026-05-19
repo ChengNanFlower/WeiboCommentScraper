@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+
+# Sensitive files (cookies, credentials)
+weibo_cookie.json
+*.env
+
+# Output directory
+output/
